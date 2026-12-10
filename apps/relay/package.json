@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@botwarren/companion": "workspace:*",
-    "ws": "8.21.0",
+    "ws": "8.23.0",
     "zod": "4.6.5"
   },
   "devDependencies": {
